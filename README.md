@@ -112,6 +112,10 @@ To uninstall: turn off Open at Login if it is on, quit Snowdrift from its menu, 
 - `MODE=gif SCALE=1 Tools/demo.sh <folder>` renders the README animation offscreen: the real
   simulation and Bobert over a made-up desktop, with a scripted pick-up, toss and window drag.
   `MODE=mp4 SCALE=2` makes a 1600x900 video of the same, `MODE=still` a single frame.
+- `MODE=video Tools/video.sh <folder>` renders a realistic demo video: the real simulation on a
+  full-size screen (1512x982 points) with made-up dark mode windows, recording a 720x450 region at
+  2x (1440x900) with a scripted pick-up, throw and window drag. `MODE=still` renders one frame of it
+  plus phone-size previews.
 - `Tools/livetest.sh <folder>` runs the development copy with fast snow next to three test windows
   for about 25 seconds and captures only those windows. Needs Screen Recording for the terminal.
 - `Tools/snapshot.sh <folder>` renders the real simulation over made-up windows offscreen and writes
