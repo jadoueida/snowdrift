@@ -5,6 +5,10 @@ and falls off when a window moves or closes. Bobert, a small fellow in a green k
 the tops of windows and shovels the deep snow off them. Snowdrift lives in the menu bar (snowflake
 icon) and has no Dock icon.
 
+![Snow piles up on windows while Bobert shovels. He gets picked up and tossed onto another window, then a dragged window shakes its snow off.](docs/demo.gif)
+
+<sub>Rendered by `Tools/demo.sh`: the app's own snow and Bobert, running over a made-up desktop.</sub>
+
 Inspired by [a Reddit post](https://www.reddit.com/r/ClaudeAI/comments/1yg5n37/reddit_asked_for_a_little_guy_who_shovels_the/)
 about Snowpane, a Windows app with a little guy who shovels the snow off your windows. Snowdrift is
 its own take for the Mac, with its own code, art and character.
@@ -105,6 +109,9 @@ To uninstall: turn off Open at Login if it is on, quit Snowdrift from its menu, 
 - Any setting can also be given for one run as an argument, as in any Mac app: `-intensity 2`,
   `-showBobert NO`, `-groundSnow NO`.
 - `Tools/icon.sh [preview.png]` draws the app icon and writes Resources/AppIcon.icns.
+- `MODE=gif SCALE=1 Tools/demo.sh <folder>` renders the README animation offscreen: the real
+  simulation and Bobert over a made-up desktop, with a scripted pick-up, toss and window drag.
+  `MODE=mp4 SCALE=2` makes a 1600x900 video of the same, `MODE=still` a single frame.
 - `Tools/livetest.sh <folder>` runs the development copy with fast snow next to three test windows
   for about 25 seconds and captures only those windows. Needs Screen Recording for the terminal.
 - `Tools/snapshot.sh <folder>` renders the real simulation over made-up windows offscreen and writes
